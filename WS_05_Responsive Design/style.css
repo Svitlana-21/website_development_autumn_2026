@@ -1,0 +1,271 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+}
+p{
+    color: blue;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+/* Поля и отступы к <div> элементу Урок 2 Задание 3 */
+.content-box {
+    padding: 20px;
+    margin: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #cccccc;
+}
+
+/* Форматирование таблицы и формы Урок 2 Задание 4 */
+table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    
+    th {
+      background-color: #f2f2f2;
+    }
+    
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 400px;
+      max-width: 100%;
+    }
+    
+    label {
+      font-weight: bold;
+    }
+    
+    input[type="text"], input[type="email"] {
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    
+    input[type="submit"] {
+      background-color: #0066cc;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+    }
+    
+    input[type="submit"]:hover {
+      background-color: #004c99;
+    }
+    
+    /* Style My Studies section */
+.content-box {
+    width: 100;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+/* Center the image */
+img {
+    display: block;
+    margin: 0 auto;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+/* Кнопка, плавно меняющая цвет фона Урок 3 Задание 1 */
+.transition-button {
+      background-color: lightblue;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      transition: background-color o.3s ease;
+    }
+
+    .transition-button:hover {
+      background-color: lightcoral;
+    }
+
+    /* Создание фнимации Урок 3 Задание 2 */
+    .animation-box {
+      width: 50px;
+      height: 50px;
+      background-color: lightgreen;
+      position: relative;
+      animation: move 2s infinite alternate;
+    }
+
+    @keyframes move {
+      from {
+        left: 0;
+      }
+    to {
+      left: 100px;
+        }
+      }
+      
+      /* Task 3: Pseudo-classes */
+
+      .pseudo-list li:nth-child(odd) {
+        background-color: lightgray;
+      }
+
+      .pseudo-list li:nth-child(even) {
+        background-color: white;
+      }
+       /* Task 4: CSS Filters */
+
+       .filter-image {
+        filter: grayscale(100%);
+        transition: filter 0.3s ease;
+      }
+
+      .filter-image:hover {
+        filter: grayscale(0%);
+      }
+      /* Task 5: CSS Pseudo-elements */
+      .quote { 
+        position: relative;
+        padding-left: 20px;
+        font-style: italic;
+      }
+
+      .quote::before {
+        content: '“';
+        font-size: 40px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: gray;
+      }
+      /*Grid Layout */
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+
+      .grid-item {
+        background-color: lightgreen;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Flexbox Layout */
+
+      .flex-container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+
+      .box {
+        background-color: lightblue;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Media Queries */
+
+      .responsive-box {
+        padding: 20px;
+        text-align: center;
+      }
+
+      @media (max-width: 600px) {
+        .responsive-box {
+          background-color: lightcoral;
+        }
+      }
+
+      @media (min-width: 601px) {
+        .responsive-box {
+          background-color: lightseagreen;
+        }
+      }
+
+      /*Чтобы расчёты ширины всегда были предсказуемыми*/
+      
+       * {
+        box-sizing: border-box;
+      }
+
+      /* Responsive Two-Column Layout */
+
+      .responsive-container {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .column {
+        flex: 1;
+        padding: 10px;
+        background-color: lightblue;
+        border: 1px solid blue;
+      }
+
+      @media (max-width: 600px) {
+        .column {
+          flex: 100%;
+        }
+      }
+
+      /* Responsive Image */
+
+      .responsive-image {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* Media Queries */
+
+      .media-query-box {
+        background-color: lightblue;
+        padding: 20px;
+        text-align: center;
+      }
+
+      @media (max-width: 600px) {
+        .media-query-box {
+          background-color: lightcoral;
+        }
+      }
+
+      @media (min-width: 601px) {
+        .media-query-box {
+          background-color: lightblue;
+        }
+      }
+
+      /* Task 4: Responsive Navigation */
+
+    .responsive-nav {
+        display: flex;
+        list-style: none;
+    } 
+
+    @media (max-width: 600px) {
+        .responsive-nav .nav-list {
+            display: none;
+        }
+
+        .responsive-nav .menu-toggle {
+            display: block;
+        }
+    }
+
+
+
+      
