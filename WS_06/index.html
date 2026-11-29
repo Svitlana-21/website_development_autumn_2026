@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisat</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background-color: #abbda3;
+        font-family: Arial, sans-serif;
+        color: #55483f;
+      }
+
+      .card-img-top {
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .card {
+        margin-bottom: 20px;
+      }
+
+      /* Carousel size */
+      .carousel {
+        max-width: 600px;
+        margin: 30px auto;
+      }
+
+      /* Image inside carousel */
+      .carousel-item img {
+        width: 100%;
+        height: 350px;
+        object-fit: contain;
+      }
+
+    </style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="#">Brand</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+  <div class="row">
+    <div class="col-md-4 col-12">Column 1</div>
+    <div class="col-md-4 col-12">Column 2</div>
+    <div class="col-md-4 col-12">Column 3</div>
+  </div>
+</div>
+
+<div class="container my-4">
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-4 col-12 mb-3">
+      <div class="card">
+        <img src="images/1.jfif" class="card-img-top" alt="Forest cat">
+        <div class="card-body">
+          <h5 class="card-title">Forest Cat</h5>
+          <p class="card-text">A beautiful cat from the forest.</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4 col-12 mb-3">
+      <div class="card">
+        <img src="images/2.jfif" class="card-img-top" alt="Japanese cat">
+        <div class="card-body">
+          <h5 class="card-title">Japanese Cat</h5>
+          <p class="card-text">A lovely Japanese cat.</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4 col-12 mb-3">
+      <div class="card">
+        <img src="images/3.jfif" class="card-img-top" alt="Siberian cat">
+        <div class="card-body">
+          <h5 class="card-title">Siberian Cat</h5>
+          <p class="card-text">A beautiful Siberian cat.</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Carousel -->
+<div class="container">
+  <div id="KisatCarousel" class="carousel slide">
+  
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+      <img src="images/1.jfif" class="d-block w-100" alt="Forest cat">
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/2.jfif" class="d-block w-100" alt="Japanilainen kissa">
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/3.jfif" class="d-block w-100" alt="Siperian kissa">
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#KisatCarousel" data-bs-slide="prev">
+    
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#KisatCarousel" data-bs-slide="next">
+
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+    </div>
+  </div>
+
+  <div class="alert alert-success" role="alert">
+  A success alert—check it out!
+  </div>
+
+  <button type="button" class="btn btn-success">Lähetä</button>
+
+<!-- Bootstrap JavaScript (place before closing </body> tag) -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+
+</html>
